@@ -29,3 +29,6 @@ python3 scripts/readpath.py ../练习/题目.md
 - 对数字文件夹是独立的核对练习，待核对的数字.csv 保留旧稿中一处已知错误。先做再看结果。check_pairs.py 可从读者包运行 python3 对数字/check_pairs.py，只读文件。
 - 第 05 节海报是模拟通知，假定修改时间请看文章题面，解压时间不作依据。
 - 第 07 节面包店附有原行号稿。第 09 节新规则测试只给 AI 题面，先别附答案；两篇复盘的互动数据和评论均为演练。
+
+完整附录
+打开「appendix/README.md」，跟着三张图算每千次曝光收藏、查表格错位、调整粉丝上限和按作者去重。在线阅读 https://github.com/TofuGrip/codex-writing-kit/tree/main/读者包/appendix

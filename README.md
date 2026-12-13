@@ -1,6 +1,8 @@
 # 用 Codex 搭建个人 AI 写作系统
 
-[**下载读者包（ZIP，约 3.5 MB）**](https://raw.githubusercontent.com/TofuGrip/codex-writing-kit/main/codex-writing-kit.zip)　·　[按 37 个主题看原帖](index/README.md)　·　[读一篇示范稿](读者包/练习/第一篇短稿.md)
+[**下载读者包（ZIP，约 3.9 MB）**](https://raw.githubusercontent.com/TofuGrip/codex-writing-kit/main/codex-writing-kit.zip)　·　[按 37 个主题看原帖](index/README.md)　·　[读一篇示范稿](读者包/练习/第一篇短稿.md)
+
+**[打开图文附录 · 复盘写作、筛选选题和 Excel 公式](读者包/appendix/README.md)**
 
 这是《从选题到发稿，手把手教你用 Codex 搭建个人 AI 写作系统》的配套资料。你可以用一条笔记练习选题、写稿、查证，再把自己满意的改法留给下一篇。
 
