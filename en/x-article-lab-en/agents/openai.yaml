@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Article Lab · English"
+  short_description: "Turn notes into tested tutorials with sources and examples"
+  default_prompt: "Use $x-article-lab-en to review my tutorial for a first-time reader. Check the headline, steps, evidence and images. Give prioritized fixes and leave the draft unchanged."

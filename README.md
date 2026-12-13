@@ -1,3 +1,5 @@
+**[English guide and Codex skill](en/README.md) · [Download the English kit](https://raw.githubusercontent.com/TofuGrip/codex-writing-kit/main/codex-writing-kit-en.zip) · [Browse 37 topics in English](en/topics/README.md)**
+
 # 用 Codex 搭建个人 AI 写作系统
 
 [**下载读者包（ZIP，约 3.9 MB）**](https://raw.githubusercontent.com/TofuGrip/codex-writing-kit/main/codex-writing-kit.zip)　·　[按 37 个主题看原帖](index/README.md)　·　[读一篇示范稿](读者包/练习/第一篇短稿.md)
