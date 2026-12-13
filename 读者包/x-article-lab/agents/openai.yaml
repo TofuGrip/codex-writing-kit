@@ -1,0 +1,4 @@
+interface:
+  display_name: "X 长文选题与审稿实验室"
+  short_description: "从中英文高收藏样本提炼写法，策划和审读中文长教程的选题、证据与图文流程"
+  default_prompt: "请用 $x-article-lab 参考同类小账号样本审核这篇中文长教程，定位问题并按优先级给建议，保留原稿。"

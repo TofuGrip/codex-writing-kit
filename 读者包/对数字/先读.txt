@@ -1,0 +1,1 @@
+本题重现未发布草稿中的数字错配。待核对的数字.csv 不是正确数据。请以同包 x-article-lab/references/articles.csv 原帖链接为准。脚本会把核对结果显示在窗口，不写文件。
